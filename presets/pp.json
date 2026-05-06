@@ -1,0 +1,12 @@
+{
+    "nombre": "pp",
+    "u_min": 127,
+    "u_max": 185,
+    "area": 0.5,
+    "blur": 2,
+    "m_izq": 18,
+    "m_der": 18,
+    "m_sup": 21,
+    "m_inf": 19,
+    "usar_adaptativo": false
+}

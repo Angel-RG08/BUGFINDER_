@@ -1,0 +1,11 @@
+{
+    "archivo_objetivo": "Athericidae_EARN_3_45447.png",
+    "u_min": 127,
+    "u_max": 185,
+    "area": 0.5,
+    "blur": 2,
+    "m_izq": 15,
+    "m_der": 15,
+    "m_sup": 15,
+    "m_inf": 15
+}
